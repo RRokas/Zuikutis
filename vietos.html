@@ -52,7 +52,7 @@
     <section class="form-card" id="registracija" aria-labelledby="regTitle">
       <span class="tape"></span>
       <form id="regForm">
-        <h2 id="regTitle">Registracija <span style="color:var(--orange-btn)">·</span> <span id="fYearLabel"></span></h2>
+        <h2 id="regTitle">Registracija <span class="sep" style="color:var(--orange-btn)">·</span> <span id="fYearLabel"></span></h2>
         <p style="color:var(--muted);font-weight:600">Užpildykite formą – susisieksime ir pakviesime susipažinti. Nieko mokėti dabar nereikia.</p>
         <div class="form-grid">
           <div class="fieldset-title"><svg class="art" viewBox="0 0 100 132" style="--ear:#7cc8f2"><use href="#rosette"/></svg> Apie vaikutį</div>
@@ -61,7 +61,7 @@
           <div class="field"><label for="fBirth">Gimimo data</label><input id="fBirth" type="date" required><div class="hint" id="birthHint"></div></div>
           <div class="field"><label for="fGroup">Grupė</label><select id="fGroup" required></select><div class="hint">Parinksime automatiškai pagal gimimo datą.</div></div>
 
-          <div class="fieldset-title"><svg class="art"><use href="#sun"/></svg> Tėvelių kontaktai</div>
+          <div class="fieldset-title"><svg class="art" viewBox="0 0 100 100"><use href="#sun"/></svg> Tėvelių kontaktai</div>
           <div class="field"><label for="fParent">Mamos arba tėčio vardas, pavardė</label><input id="fParent" required autocomplete="name" placeholder="pvz. Rasa Petraitienė"></div>
           <div class="field"><label for="fPhone">Telefonas</label><input id="fPhone" type="tel" required autocomplete="tel" placeholder="+370 6__ _____" pattern="\+?[0-9 ]{8,}"></div>
           <div class="field full"><label for="fEmail">El. paštas <small>(neprivaloma)</small></label><input id="fEmail" type="email" autocomplete="email" placeholder="vardas@pastas.lt"></div>

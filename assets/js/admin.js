@@ -181,7 +181,7 @@
     }
     h += '</section>';
 
-    h += '<section class="panel"><h2>' + art('fir') + 'Artimiausi renginiai</h2><ul class="list">' + events.map(function (e, i) {
+    h += '<section class="panel"><h2>' + art('fir') + 'Artimiausi renginiai</h2><ul class="list events">' + events.map(function (e, i) {
       return '<li><span class="stamp">' + Z.fmtStamp(e.date) + '</span><div class="grow"><b>' + esc(e.title) + '</b><span class="sub">' +
         esc(e.time) + ' val. · ' + esc(e.who) + '</span></div>' +
         '<button type="button" class="btn btn-sm btn-ghost" data-action="msg-event" data-date="' + e.date + '">Priminti</button></li>';

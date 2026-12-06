@@ -54,10 +54,10 @@
       '<g transform="translate(22 22) scale(.56)">' + ladybug + '</g>'],
     leaf: ['0 0 100 100', '<path d="' + leafPath + '" fill="currentColor"/>'],
     carrot: ['0 0 100 100',
-      '<g stroke="var(--carrot-top,#2f9a52)" stroke-width="6" stroke-linecap="round" fill="none">' +
+      '<g style="stroke:var(--carrot-top,#2f9a52)" stroke-width="6" stroke-linecap="round" fill="none">' +
       '<path d="M50 30 L36 6"/><path d="M50 30 L46 2"/><path d="M50 30 L56 3"/><path d="M50 30 L66 8"/><path d="M50 30 L28 16"/><path d="M50 30 L73 18"/></g>' +
-      '<path d="M32 30 Q50 22 68 30 Q62 66 52 96 Q50 100 48 96 Q38 66 32 30 Z" fill="var(--carrot,#f28a1a)"/>' +
-      '<path d="M38 42 h9 M54 50 h8 M41 60 h7 M53 70 h6 M45 80 h5" stroke="var(--carrot-line,#b9580a)" stroke-width="3" stroke-linecap="round"/>'],
+      '<path d="M32 30 Q50 22 68 30 Q62 66 52 96 Q50 100 48 96 Q38 66 32 30 Z" style="fill:var(--carrot,#f28a1a)"/>' +
+      '<path d="M38 42 h9 M54 50 h8 M41 60 h7 M53 70 h6 M45 80 h5" style="stroke:var(--carrot-line,#b9580a)" stroke-width="3" stroke-linecap="round"/>'],
     sun: ['0 0 100 100',
       rays(50, 50, 30, 48, 12, 9, '#ffb81c') +
       '<circle cx="50" cy="50" r="31" fill="#ffd93b" stroke="#f5b301" stroke-width="2"/>' +
@@ -65,10 +65,10 @@
       '<path d="M38 58 q12 12 24 0" stroke="#c0392b" stroke-width="3.5" fill="none" stroke-linecap="round"/>' +
       '<circle cx="33" cy="56" r="5" fill="#ff8f6b" opacity=".55"/><circle cx="67" cy="56" r="5" fill="#ff8f6b" opacity=".55"/>'],
     butterfly: ['0 0 100 80',
-      '<g fill="var(--wing,#3d8fe0)">' +
+      '<g style="fill:var(--wing,#3d8fe0)">' +
       '<path d="M48 40 C30 4 4 8 8 28 C10 42 30 44 48 42Z"/><path d="M48 44 C30 46 14 58 22 70 C30 80 44 62 48 46Z"/>' +
       '<path d="M52 40 C70 4 96 8 92 28 C90 42 70 44 52 42Z"/><path d="M52 44 C70 46 86 58 78 70 C70 80 56 62 52 46Z"/></g>' +
-      '<g fill="var(--wing2,#ffd93b)"><circle cx="24" cy="26" r="6"/><circle cx="76" cy="26" r="6"/><circle cx="32" cy="60" r="4"/><circle cx="68" cy="60" r="4"/></g>' +
+      '<g style="fill:var(--wing2,#ffd93b)"><circle cx="24" cy="26" r="6"/><circle cx="76" cy="26" r="6"/><circle cx="32" cy="60" r="4"/><circle cx="68" cy="60" r="4"/></g>' +
       '<ellipse cx="50" cy="44" rx="4" ry="17" fill="' + INK + '"/>' +
       '<path d="M48 30 Q42 14 36 12 M52 30 Q58 14 64 12" stroke="' + INK + '" stroke-width="2.2" fill="none" stroke-linecap="round"/>' +
       '<circle cx="36" cy="12" r="2.6" fill="' + INK + '"/><circle cx="64" cy="12" r="2.6" fill="' + INK + '"/>'],
@@ -125,9 +125,9 @@
     /* Popierinis zuikutis – kaip studijos viršelio nuotraukoje */
     rosette: ['0 0 100 132',
       '<path d="M30 62 C16 30 20 2 33 2 C46 2 47 32 43 62Z" fill="#fff"/>' +
-      '<path d="M33 56 C25 32 27 12 33 12 C40 12 41 34 39 56Z" fill="var(--ear,#f2c94c)"/>' +
+      '<path d="M33 56 C25 32 27 12 33 12 C40 12 41 34 39 56Z" style="fill:var(--ear,#f2c94c)"/>' +
       '<path d="M70 62 C84 30 80 2 67 2 C54 2 53 32 57 62Z" fill="#fff"/>' +
-      '<path d="M67 56 C75 32 73 12 67 12 C60 12 59 34 61 56Z" fill="var(--ear,#f2c94c)"/>' +
+      '<path d="M67 56 C75 32 73 12 67 12 C60 12 59 34 61 56Z" style="fill:var(--ear,#f2c94c)"/>' +
       '<circle cx="50" cy="82" r="35" fill="#eef0f7"/>' +
       '<circle cx="50" cy="82" r="17.5" fill="none" stroke="#c4c9da" stroke-width="35" stroke-dasharray="2.29 2.29"/>' +
       '<circle cx="50" cy="82" r="35" fill="none" stroke="#aeb4c8" stroke-width="1.2"/>' +
@@ -137,7 +137,7 @@
       '<ellipse cx="50" cy="87.5" rx="4.5" ry="3.2" fill="#111"/>' +
       '<path d="M50 90 V94 M44.5 95 Q50 99 55.5 95" stroke="#111" fill="none" stroke-width="1.6" stroke-linecap="round"/>' +
       '<ellipse cx="35" cy="118" rx="11" ry="9" fill="#fff"/><ellipse cx="65" cy="118" rx="11" ry="9" fill="#fff"/>' +
-      '<g fill="var(--ear,#f2c94c)" opacity=".85"><ellipse cx="35" cy="121" rx="4.5" ry="3.5"/><circle cx="29.5" cy="114" r="2.2"/><circle cx="35" cy="112" r="2.2"/><circle cx="40.5" cy="114" r="2.2"/>' +
+      '<g style="fill:var(--ear,#f2c94c)" opacity=".85"><ellipse cx="35" cy="121" rx="4.5" ry="3.5"/><circle cx="29.5" cy="114" r="2.2"/><circle cx="35" cy="112" r="2.2"/><circle cx="40.5" cy="114" r="2.2"/>' +
       '<ellipse cx="65" cy="121" rx="4.5" ry="3.5"/><circle cx="59.5" cy="114" r="2.2"/><circle cx="65" cy="112" r="2.2"/><circle cx="70.5" cy="114" r="2.2"/></g>'],
 
     /* Studijos šeimininkas Zuikis (kostiumas su raudonu peteliške) */
