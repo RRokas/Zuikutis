@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administravimas – Zuikutis</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2747c9">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/baloo-2-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/zuikutis.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+</head>
+<body class="admin">
+<script src="../assets/js/sprite.js"></script>
+
+<div class="demo-bar">Demonstracinė versija · vaikų ir tėvelių duomenys išgalvoti · žinutės niekur neišsiunčiamos</div>
+
+<!-- ============ Prisijungimas ============ -->
+<section class="login" id="login" hidden>
+  <svg class="r art" viewBox="0 0 100 132" style="left:8%;--ear:#f2c94c;transform:rotate(-8deg)" aria-hidden="true"><use href="#rosette"/></svg>
+  <svg class="r art" viewBox="0 0 100 132" style="right:10%;--ear:#4caf50;transform:rotate(6deg)" aria-hidden="true"><use href="#rosette"/></svg>
+  <div class="login-card">
+    <svg aria-hidden="true"><use href="#logo"/></svg>
+    <h1>Sveiki sugrįžę!</h1>
+    <p>„Zuikučio“ studijos administravimas</p>
+    <form id="loginForm">
+      <div class="field"><label for="lEmail">El. paštas</label><input id="lEmail" type="email" value="studija@zuikutis.lt" autocomplete="username"></div>
+      <div class="field"><label for="lPass">Slaptažodis</label><input id="lPass" type="password" value="morkytes2026" autocomplete="current-password"></div>
+      <button class="btn" type="submit">Prisijungti <svg class="ico"><use href="#i-arrow"/></svg></button>
+    </form>
+    <p class="login-note">Demo: duomenys jau įvesti – tiesiog spauskite „Prisijungti“.</p>
+  </div>
+</section>
+
+<!-- ============ Programa ============ -->
+<div class="app" id="app" hidden>
+  <aside class="side">
+    <a class="side-brand" href="#apzvalga">
+      <svg aria-hidden="true"><use href="#logo"/></svg>
+      <span><b>Zuikutis</b><small>Administravimas</small></span>
+    </a>
+    <nav class="side-nav" aria-label="Administravimo meniu">
+      <a href="#apzvalga" data-view="apzvalga"><svg><use href="#i-home"/></svg><span>Apžvalga</span></a>
+      <a href="#vaikai" data-view="vaikai"><svg><use href="#i-smile"/></svg><span>Vaikai</span></a>
+      <a href="#zinutes" data-view="zinutes"><svg><use href="#i-chat"/></svg><span>Žinutės</span></a>
+      <a href="#paraiskos" data-view="paraiskos"><svg><use href="#i-inbox"/></svg><span>Paraiškos</span><span class="count" id="navCount" hidden></span></a>
+    </nav>
+    <div class="side-foot">
+      <a href="../" target="_blank" rel="noopener"><svg><use href="#i-external"/></svg>Viešas puslapis</a>
+      <button type="button" data-action="reset"><svg><use href="#i-refresh"/></svg>Atstatyti demo</button>
+      <button type="button" data-action="logout"><svg><use href="#i-logout"/></svg>Atsijungti</button>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="topbar">
+      <svg class="logo" aria-hidden="true"><use href="#logo"/></svg><b>Zuikutis</b>
+      <a class="icon-btn" href="../" target="_blank" rel="noopener" aria-label="Viešas puslapis"><svg><use href="#i-external"/></svg></a>
+      <button class="icon-btn" type="button" data-action="reset" aria-label="Atstatyti demo"><svg><use href="#i-refresh"/></svg></button>
+      <button class="icon-btn" type="button" data-action="logout" aria-label="Atsijungti"><svg><use href="#i-logout"/></svg></button>
+    </div>
+    <div id="view"></div>
+  </main>
+</div>
+
+<dialog class="drawer" id="drawer" aria-label="Vaiko informacija"></dialog>
+<dialog class="modal" id="modal"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/store.js"></script>
+<script src="../assets/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Laisvos vietos ir registracija – Zuikutis</title>
+  <meta name="description" content="Laisvos vietos ikimokyklinio ugdymo studijos „Zuikutis“ grupėse ir registracija mokslo metams.">
+  <meta name="theme-color" content="#2747c9">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/baloo-2-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/zuikutis.css">
+</head>
+<body>
+<script src="assets/js/sprite.js"></script>
+
+<div class="demo-bar">Demonstracinė versija · registracija niekur neišsiunčiama · <a href="admin/">Administratoriaus demo →</a></div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Zuikutis – pradžia">
+      <svg aria-hidden="true"><use href="#logo"/></svg>
+      <span><b>Zuikutis</b><small>ikimokyklinio ugdymo studija</small></span>
+    </a>
+    <nav class="nav" aria-label="Pagrindinis meniu">
+      <a href="./#apie">Apie</a>
+      <a href="./#veiklos">Ką veikiame</a>
+      <a href="./#duk">Klausimai</a>
+      <a href="./#kontaktai">Kontaktai</a>
+    </nav>
+    <a class="btn btn-sm btn-blue" href="tel:+37061559255"><svg class="ico"><use href="#i-phone"/></svg><span>Skambinti</span></a>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <svg class="fly art" viewBox="0 0 100 80" style="--wing:#ffd93b;--wing2:#e02727" aria-hidden="true"><use href="#butterfly"/></svg>
+    <svg class="r art" viewBox="0 0 100 132" style="right:22%;--ear:#f2c94c;transform:rotate(-6deg)" aria-hidden="true"><use href="#rosette"/></svg>
+    <svg class="r art" viewBox="0 0 100 132" style="right:9%;--ear:#e0452b;transform:rotate(5deg)" aria-hidden="true"><use href="#rosette"/></svg>
+    <div class="wrap">
+      <a class="back" href="./"><svg class="ico"><use href="#i-back"/></svg> Į pradžią</a>
+      <h1>Laisvos vietos</h1>
+      <p>Pasirinkite mokslo metus ir grupę – registracija užtruks vos porą minučių. Kiekviena oranžinė morkytė – laisva vieta! 🥕</p>
+    </div>
+  </section>
+
+  <div class="wrap page-main">
+    <div class="year-tabs" role="tablist" aria-label="Mokslo metai" id="yearTabs"></div>
+    <p class="year-note" id="yearNote"></p>
+
+    <div class="slots" id="slots"></div>
+
+    <section class="form-card" id="registracija" aria-labelledby="regTitle">
+      <span class="tape"></span>
+      <form id="regForm">
+        <h2 id="regTitle">Registracija <span style="color:var(--orange-btn)">·</span> <span id="fYearLabel"></span></h2>
+        <p style="color:var(--muted);font-weight:600">Užpildykite formą – susisieksime ir pakviesime susipažinti. Nieko mokėti dabar nereikia.</p>
+        <div class="form-grid">
+          <div class="fieldset-title"><svg class="art" viewBox="0 0 100 132" style="--ear:#7cc8f2"><use href="#rosette"/></svg> Apie vaikutį</div>
+          <div class="field"><label for="fChildFirst">Vardas</label><input id="fChildFirst" required autocomplete="off" placeholder="pvz. Ugnė"></div>
+          <div class="field"><label for="fChildLast">Pavardė</label><input id="fChildLast" required autocomplete="off" placeholder="pvz. Petraitytė"></div>
+          <div class="field"><label for="fBirth">Gimimo data</label><input id="fBirth" type="date" required><div class="hint" id="birthHint"></div></div>
+          <div class="field"><label for="fGroup">Grupė</label><select id="fGroup" required></select><div class="hint">Parinksime automatiškai pagal gimimo datą.</div></div>
+
+          <div class="fieldset-title"><svg class="art"><use href="#sun"/></svg> Tėvelių kontaktai</div>
+          <div class="field"><label for="fParent">Mamos arba tėčio vardas, pavardė</label><input id="fParent" required autocomplete="name" placeholder="pvz. Rasa Petraitienė"></div>
+          <div class="field"><label for="fPhone">Telefonas</label><input id="fPhone" type="tel" required autocomplete="tel" placeholder="+370 6__ _____" pattern="\+?[0-9 ]{8,}"></div>
+          <div class="field full"><label for="fEmail">El. paštas <small>(neprivaloma)</small></label><input id="fEmail" type="email" autocomplete="email" placeholder="vardas@pastas.lt"></div>
+          <div class="field full"><label for="fComment">Klausimai ar pastabos <small>(neprivaloma)</small></label><textarea id="fComment" placeholder="Pvz. nuo kada norėtumėte pradėti, ar vaikutis turi alergijų…"></textarea></div>
+          <label class="check full"><input type="checkbox" required> Sutinku, kad studija „Zuikutis“ tvarkytų šiuos duomenis registracijos tikslais ir susisiektų su manimi.</label>
+        </div>
+        <div class="form-actions">
+          <button class="btn" type="submit"><svg class="ico"><use href="#i-send"/></svg> Siųsti registraciją</button>
+          <span class="note">Atsakysime per 1–2 darbo dienas.</span>
+        </div>
+      </form>
+    </section>
+
+    <div class="help-strip">
+      <div><b>Turite klausimų?</b><br><span style="color:var(--muted);font-weight:600">Mielai papasakosime apie užsiėmimus ir grupes.</span></div>
+      <a class="btn btn-green" href="tel:+37061559255"><svg class="ico"><use href="#i-phone"/></svg> +370 615 59 255</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Ikimokyklinio ugdymo studija „Zuikutis“, Ukmergė</span>
+    <span class="links">
+      <a href="./">Pradžia</a>
+      <a href="https://www.facebook.com/people/Ikimokyklinio-ugdymo-studija-Ukmerg%C4%97je-Zuikutis/100057302566283/" target="_blank" rel="noopener">Facebook</a>
+      <a href="admin/">Administratoriui</a>
+    </span>
+  </div>
+</footer>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/store.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
